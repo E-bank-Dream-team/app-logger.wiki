@@ -39,7 +39,7 @@ To include library in a project add to `pom.xml` file the below dependency
   <dependency>
     <groupId>com.example</groupId>
     <artifactId>app-logger</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0</version>
   </dependency>
   ...
 </dependencies>
