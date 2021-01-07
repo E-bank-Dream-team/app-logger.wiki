@@ -45,7 +45,7 @@ To include library in a project add to `pom.xml` file the below dependency
 </dependencies>
 ....
 
-## Use AppLogger in a project
+== Use AppLogger in a project
 Use AppLogger to log messages on different levels, i.e.:
 
 * trace
@@ -64,3 +64,15 @@ import com.example.logger.AppLogger;
 
 All logs from AppLogger are saved in `logs/all.log` file.
 
+== Modify logback configuration
+
+If you want to modify logback configuration you need to create `logback.xml` file with included link:https://github.com/E-bank-Dream-team/app-logger/blob/main/src/main/resources/logback_applogger.xml[`logback_applogger.xml`] like below
+
+....
+<configuration>
+  <include resource="logback_applogger_included.xml"/>
+
+  <!--  HERE ADD YOUR CONFIG  -->
+
+</configuration>
+....
