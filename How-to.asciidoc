@@ -1,4 +1,8 @@
-== Using as dependency in a project
+:toc:
+
+= How to
+
+== Add dependency to a project
 This library can be downloaded from GitHub's packages repository, which can be found under: link:https://github.com/orgs/E-bank-Dream-team/packages[E-Bank Team's packages browser]. In order to be able to download it, you need to specify the package repository location in your project's `pom.xml` file. To do this, include add E-Bank team's package repository to the `<repositories>` like below:
 
 ....
@@ -40,3 +44,23 @@ To include library in a project add to `pom.xml` file the below dependency
   ...
 </dependencies>
 ....
+
+## Use AppLogger in a project
+Use AppLogger to log messages on different levels, i.e.:
+
+* trace
+* debug
+* info
+* warn
+* error
+
+For example:
+....
+import com.example.logger.AppLogger;
+...
+  AppLogger.info("Message log with info level");
+...
+....
+
+All logs from AppLogger are saved in `logs/all.log` file.
+
